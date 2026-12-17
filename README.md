@@ -4,9 +4,7 @@ Restore a user's removed roles in one click, with an audit record of each remova
 
 Built with a custom table, a business rule, a subflow and a UI action.
 
-![Walkthrough of the restore process](media/demo.gif)
-
-[Watch the walkthrough in higher quality (MP4)](media/demo.mp4)
+[Download the 49-second walkthrough video (MP4)](media/demo.mp4?raw=true)
 
 ## The problem
 
